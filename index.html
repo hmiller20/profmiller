@@ -11,41 +11,18 @@
   <style>
     /* ---- the whole look of the site lives here ---- */
     body {
-      color: #000;                     /* body text is black, on white highlights */
+      background-color: #D4F1F9;       /* pale blue background */
+      color: #000;                     /* black text */
       font-family: 'Archivo', Arial, Helvetica, sans-serif;
-      line-height: 1.9;                /* roomy lines so highlight rows don't touch */
+      line-height: 1.5;                /* space between lines */
       max-width: 760px;                /* keep text from stretching too wide */
-      margin: 40px auto;               /* center the column on the page */
-      padding: 40px 32px;              /* breathing room around edges */
-      position: relative;              /* sit above the fixed background */
-      z-index: 1;
-    }
-
-    /* white marker-highlight that hugs each line of body text */
-    .hl {
-      background: #fff;
-      color: #000;
-      padding: 0.1em 0.32em;
-      border-radius: 3px;
-      box-decoration-break: clone;
-      -webkit-box-decoration-break: clone;
-    }
-
-    /* full-viewport animated Grainient background (React Bits port) */
-    #grainient-bg {
-      position: fixed;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      z-index: -1;
-      background-color: #001F3F;       /* fallback while WebGL loads */
+      margin: 0 auto;                  /* center the column on the page */
+      padding: 40px 20px;              /* breathing room around edges */
     }
 
     h1, h2 {
       text-align: center;              /* headings are centered */
       font-weight: 700;
-      color: #ffffff;                  /* headers stay white on the gradient */
-      text-shadow: 0 1px 4px rgba(0, 31, 63, 0.55);
     }
 
     h1 { font-size: 1.8rem; margin-bottom: 24px; }
@@ -66,71 +43,42 @@
 </head>
 <body>
 
-  <div id="grainient-bg"></div>
-
   <h1>Harrison Miller's Website</h1>
 
   <p>
-    <span class="hl">Hi there! My name's Harrison, and I'm a fifth year social psychology PhD student and educator in the <a href="https://jonmaner.com">Maner Lab</a> at Florida State University. When I'm not teaching, I enjoy watching psychological thrillers, playing chess, and running (although not as much during Tallahassee summers). Welcome to my website; have a look around!</span>
+    Hello! My name is Harrison, and I'm a fifth year social psychology PhD student and educator in the <a href="https://jonmaner.com">Maner Lab</a> at Florida State University. When I'm not teaching, I enjoy watching psychological thrillers, playing chess, and running (although not as much during Tallahassee summers). Welcome to my website; have a look around!
   </p>
 
   <h2>Basics</h2>
   <p>
-    <span class="hl">Here's my <a href="files/harrison-miller-cv.pdf">CV</a> and a link to my <a href="https://scholar.google.com/citations?user=IZLM32wAAAAJ&hl=en&oi=ao">google scholar page</a>.</span>
+    Here's my <a href="files/harrison-miller-cv.pdf">CV</a> and a link to my <a href="https://scholar.google.com/citations?user=IZLM32wAAAAJ&hl=en&oi=ao">google scholar page</a>.
   </p>
 
   <h2>Teaching Philosophy</h2>
   <p>
-    <span class="hl">Whether I'm teaching the principles of leadership, personality traits, or the psychology of selfhood, everyone who walks into the room already has a lifetime of lived data. My job is to give students the conceptual tools to examine that material. When a student realizes that a theory they just learned describes something they have been experiencing for years—that's the moment I'm after. Good teaching is good leadership, and for me that means a focus on students' personal growth and an emphasis on human connection.</span>
+    When I teach psychology, everyone who walks into the room already has a lifetime of lived data. My job is to give students the conceptual tools to examine that material. When a student realizes that a theory they just learned describes something they have been experiencing for years—that's the moment I'm after. Good teaching is good leadership, and for me that means a focus on students' personal growth and an emphasis on human connection.
   </p>
   <p>
-    <span class="hl">Those two principles might seem to be jeopardized by fast moving technologies like AI. But I embrace new modes of learning and engaging, because in the end, technology can't mimic the flow state created by a quirky class discussion or the feeling of helping a student in office hours.</span>
+    Those two principles might seem to be jeopardized by fast moving technologies like AI. But I embrace new modes of learning and engaging, because in the end, technology can't mimic the flow state created by a fun class discussion or the feeling of helping a student in office hours.
   </p>
   <p>
-    <span class="hl">So, I don’t try to make my classes AI-proof. I try to make them AI-independent: valuable in ways that AI cannot replicate. The heuristic I use when designing courses is whether it would be worth walking across campus for on a Friday morning in January.</span>
+    So, I don’t try to make my classes AI-proof. I try to make them AI-independent: valuable in ways that AI cannot replicate. The heuristic I use when designing courses is whether it would be worth walking across campus for on a Friday morning in January.
   </p>
 
   <h2>Syllabi and Future Course Ideas</h2>
   <p>
-   <span class="hl">I developed an undergraduate honors course, the Psychology of the Self. <a href="files/psych-of-the-self-syllabus.pdf">Here's the syllabus</a>.</span>
+   I developed an undergraduate honors course, the Psychology of the Self. <a href="files/psych-of-the-self-syllabus.pdf">Here's the syllabus</a>.
   </p>
   <p>
-   <span class="hl">Class idea: <a href="probabilistic-exponential.html">Probabilistic and Exponential Relationships in Modern Social Life</a></span>
+   Class idea: <a href="probabilistic-exponential.html">Probabilistic and Exponential Relationships in Modern Social Life</a>
   </p>
   <p>
-   <span class="hl">Class idea: <a href="electronic-dance-music.html">The Art and Science of Electronic Dance Music</a></span>
+   Class idea: <a href="electronic-dance-music.html">The Art and Science of Electronic Dance Music</a>
   </p>
 
   <h2>Other Fun Stuff</h2>
   <p>
-     <span class="hl"><a href="https://soundcloud.com/user-774303056">King Cobalt</a> (my music) and <a href="https://drawback-poker.vercel.app/">Whimsical Poker</a> (my custom poker app, very much a work-in-progress).</span>
+     <a href="https://soundcloud.com/user-774303056">King Cobalt</a> (my music) and <a href="https://drawback-poker.vercel.app/">Whimsical Poker</a> (my custom poker app, very much a work-in-progress).
   </p>
-  <script src="js/grainient.js"></script>
-  <script>
-    Grainient(document.getElementById('grainient-bg'), {
-      color1: '#61d7ec',
-      color2: '#0277bd',
-      color3: '#001F3F',
-      timeSpeed: 0.15,
-      colorBalance: 0.02,
-      warpStrength: 0.9,
-      warpFrequency: 5.3,
-      warpSpeed: 0.5,
-      warpAmplitude: 43,
-      blendAngle: -1,
-      blendSoftness: 0.39,
-      rotationAmount: 80,
-      noiseScale: 1.35,
-      grainAmount: 0.1,
-      grainScale: 3.5,
-      grainAnimated: false,
-      contrast: 1.5,
-      gamma: 1,
-      saturation: 1.1,
-      centerX: 0,
-      centerY: 0,
-      zoom: 0.8
-    });
-  </script>
 </body>
 </html>
